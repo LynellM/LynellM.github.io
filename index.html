@@ -81,6 +81,10 @@
     .card { border:1px solid var(--line); border-radius:14px; overflow:hidden; background:#fff; transition:.2s; display:flex; flex-direction:column; }
     .card:hover { box-shadow:0 12px 28px rgba(0,0,0,.08); transform:translateY(-3px); }
     .thumb { height:160px; display:grid; place-items:center; color:#fff; font-weight:700; font-size:14px; letter-spacing:.06em; }
+    .thumb.img { display:block; padding:0; overflow:hidden; }
+    .thumb.img img { width:100%; height:100%; object-fit:cover; display:block; }
+    .thumb.img.logo { background:#fff; border-bottom:1px solid var(--line); }
+    .thumb.img.logo img { object-fit:contain; padding:24px; }
     .card .body { padding:20px; flex:1; display:flex; flex-direction:column; }
     .card h3 { font-size:18px; margin-bottom:6px; }
     .card p { color:var(--muted); font-size:14px; flex:1; }
@@ -199,14 +203,15 @@
       <a class="card" href="#"><div class="thumb" style="background:linear-gradient(135deg,#065f46,#10b981)">CTF WRITE-UPS</div>
         <div class="body"><h3>picoCTF Web Exploitation</h3><p>Write-ups on credential bypass, SQL injection, and file upload challenges.</p>
         <div class="tags"><span class="tag">Web Security</span><span class="tag">CTF</span></div></div></a>
-      <a class="card" href="#"><div class="thumb" style="background:linear-gradient(135deg,#7c2d12,#f97316)">Intern Case Competition</div>
+      <a class="card" href="#"><div class="thumb img logo"><img src="images/rsm.png" alt="RSM logo"></div>
         <div class="body"><h3>RSM A.I. Solution</h3><p>Team placed 1st in a company wide competition among RSM interns to develop an AI solution using Microsoft Co-pilot.</p>
         <div class="tags"><span class="tag">Product Management</span><span class="tag">AI</span></div></div></a>
       <a class="card" href="projects/study-guide.html" target="_blank" rel="noopener"><div class="thumb" style="background:linear-gradient(135deg,#4c1d95,#8b5cf6)">DYNAMIC STUDY GUIDE</div>
         <div class="body"><h3>AI Usage Levels Study Guide</h3><p>Interactive, self-scoring study guide with a live scoreboard and timed exam mode. Click to try it.</p>
         <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">JavaScript</span><span class="tag">AI</span></div></div></a>
-      <div class="card soon-card"><div class="thumb" style="background:#94a3b8">COMING SOON</div>
-        <div class="body"><h3>Project Title</h3><p>Short description of the problem and what you built.</p><div class="tags"><span class="tag">Tag</span></div></div></div>
+      <div class="card"><div class="thumb img" style="background:#2b2b2b"><img src="images/cloudathon-uh.png" alt="cloudathon@UH: A National Collegial Team Competition" style="object-fit:contain"></div>
+        <div class="body"><h3>AWS Cloudathon @ UH</h3><p>Competed on a team in cloudathon@UH, a national collegiate competition in Houston, designing and presenting a cloud solution on AWS.</p>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">Cloud</span><span class="tag">Teamwork</span></div></div></div>
       <div class="card soon-card"><div class="thumb" style="background:#94a3b8">COMING SOON</div>
         <div class="body"><h3>Project Title</h3><p>Short description of the problem and what you built.</p><div class="tags"><span class="tag">Tag</span></div></div></div>
     </div>
